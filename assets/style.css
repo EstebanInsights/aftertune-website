@@ -21,7 +21,7 @@ p{text-wrap:pretty}
 .lead{color:var(--soft);font-size:clamp(1.15rem,1.7vw,1.35rem);max-width:30em}
 .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:40px 56px;align-items:center;padding-block:clamp(24px,5vw,64px) 40px}
 .hero .lead{margin-top:22px}
-.soon{display:inline-block;margin-top:30px;background:#fff;color:var(--ground);font-weight:600;border-radius:999px;padding:14px 26px;transition:color .7s}
+.store{display:inline-flex;align-items:center;min-height:48px;margin-top:30px;background:#fff;color:var(--ground);font-weight:600;border-radius:999px;padding:12px 26px;text-decoration:none;transition:color .7s}.store:hover{background:var(--accent)}.store:focus-visible{outline:3px solid #fff;outline-offset:4px;border-radius:999px}
 .needs{margin-top:14px;font-size:1rem;color:var(--soft)}
 .dial{position:relative;width:min(100%,460px);margin-inline:auto}
 .dial svg{display:block;width:100%;overflow:visible}
